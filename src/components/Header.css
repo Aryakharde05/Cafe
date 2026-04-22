@@ -1,0 +1,96 @@
+/* Navbar background gradient */
+.navbar {
+  background: linear-gradient(135deg, #6f4e37, #4a3222);
+  padding: 0.8rem 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 0 0 15px 15px;
+  transition: background 0.3s ease;
+}
+
+.navbar:hover {
+  background: linear-gradient(135deg, #7a563f, #56371f);
+}
+
+/* Brand style */
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.8rem;
+  color: #ffe4c4 !important;
+  letter-spacing: 1px;
+  transition: transform 0.3s;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.1);
+  color: #fff !important;
+}
+
+/* Nav links */
+.nav-link {
+  color: #ffe4c4 !important;
+  margin: 0 0.5rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #fff !important;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Buttons */
+.btn-outline-primary, .btn-outline-success {
+  border-width: 2px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-primary {
+  color: #ffe4c4;
+  border-color: #ffe4c4;
+}
+
+.btn-outline-primary:hover {
+  background-color: #ffe4c4;
+  color: #4a3222;
+  transform: translateY(-2px);
+}
+
+.btn-outline-success {
+  color: #ffe4c4;
+  border-color: #ffe4c4;
+}
+
+.btn-outline-success:hover {
+  background-color: #ffe4c4;
+  color: #4a3222;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .navbar-nav {
+    text-align: center;
+  }
+
+  .form.d-flex {
+    justify-content: center;
+    gap: 10px;
+  }
+}

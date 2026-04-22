@@ -1,0 +1,76 @@
+.slider-wrapper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+}
+
+.slider {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
+  position: relative;
+  height: 60vh;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 30px;
+  transition: transform 0.3s ease;
+}
+
+.slider:hover {
+  transform: scale(1.02);
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.35);
+  border-radius: 15px;
+}
+
+/* Hero slide content */
+.slider-hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  z-index: 2;
+  max-width: 800px;
+}
+
+.slider-hero-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.slider-hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.btn-hero {
+  background-color: #ffe4c4;
+  color: #6f4e37;
+  font-weight: 600;
+  padding: 10px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.btn-hero:hover {
+  background-color: #fff;
+  color: #4a3222;
+}
+
+/* Regular slide caption */
+.slider-caption {
+  position: absolute;
+  bottom: 30px;
+  left: 50px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+}

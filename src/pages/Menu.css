@@ -1,0 +1,33 @@
+.menu-page {
+  background: #fdfaf6;
+  min-height: 100vh;
+}
+
+.menu-card {
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-8px);
+}
+
+.menu-img {
+  height: 220px;
+  object-fit: cover;
+}
+
+.btn-coffee {
+  background-color: #6f4e37;
+  color: #fff;
+  border: none;
+  font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-coffee:hover {
+  background-color: #4a3222;
+}
